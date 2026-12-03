@@ -84,6 +84,13 @@ export function HomeExperience() {
             sizes="(max-width: 640px) 95vw, 60vw"
           />
           */}
+          <Asset
+            name="mascot.png"
+            className="hero-portrait hero-mascot"
+            alt="Mascot"
+            priority
+            sizes="(max-width: 640px) 95vw, 60vw"
+          />
           <a
             href="#work"
             className="scroll-cue"
