@@ -49,6 +49,7 @@ export function HomeExperience() {
             sizes="16vw"
           />
           <Link href="/why-me" className="card-link" aria-label={t("cardLink")}>
+            {/* Original ID card (with personal photo):
             <Asset
               name="developer-card.svg"
               className="developer-card"
@@ -56,11 +57,28 @@ export function HomeExperience() {
               priority
               sizes="25vw"
             />
+            */}
+            <Asset
+              name="developer-card-generic.png"
+              className="developer-card"
+              alt={t("cardAlt")}
+              priority
+              sizes="25vw"
+            />
           </Link>
+          {/* Original home photo:
           <Asset
             name="portrait.svg"
             className="hero-portrait"
             alt={t("portraitAlt")}
+            priority
+            sizes="(max-width: 640px) 95vw, 60vw"
+          />
+          */}
+          <Asset
+            name="mascot.png"
+            className="hero-portrait hero-mascot"
+            alt="Mascot"
             priority
             sizes="(max-width: 640px) 95vw, 60vw"
           />

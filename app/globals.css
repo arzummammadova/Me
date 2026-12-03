@@ -1752,6 +1752,16 @@ body:has(.content-page) {
   }
 }
 @media (min-width: 769px) { .hero-portrait img { object-fit: cover; } }
+.hero-portrait.hero-mascot img {
+  object-fit: contain;
+  object-position: center;
+}
+@media (min-width: 769px) {
+  .hero-portrait.hero-mascot img {
+    object-fit: contain;
+    object-position: center;
+  }
+}
 
 /* Portfolio process article */
 .featured-article { grid-column: 1 / -1; display: grid; grid-template-columns: 1.35fr 1fr; gap: 48px; align-items: center; padding-bottom: 42px; border-bottom: 1px solid var(--line); margin-bottom: 12px; }
