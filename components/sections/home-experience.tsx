@@ -76,9 +76,9 @@ export function HomeExperience() {
           />
           */}
           <Asset
-            name="mascot.png"
-            className="hero-portrait hero-mascot"
-            alt="Mascot"
+            name="avatar.png"
+            className="hero-portrait"
+            alt="Arzu Məmmədova avatar"
             priority
             sizes="(max-width: 640px) 95vw, 60vw"
           />
