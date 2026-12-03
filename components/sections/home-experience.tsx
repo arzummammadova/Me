@@ -75,6 +75,7 @@ export function HomeExperience() {
             sizes="(max-width: 640px) 95vw, 60vw"
           />
           */}
+          {/* 3D avatar removed:
           <Asset
             name="avatar.png"
             className="hero-portrait"
@@ -82,6 +83,7 @@ export function HomeExperience() {
             priority
             sizes="(max-width: 640px) 95vw, 60vw"
           />
+          */}
           <a
             href="#work"
             className="scroll-cue"
