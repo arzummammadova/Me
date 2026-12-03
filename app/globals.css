@@ -3854,3 +3854,11 @@ main.content-page > .page-body { margin-top: clamp(36px, 4vw, 60px); }
 .post-prompt-cta { margin-top: 40px; padding: 26px; border-radius: 16px; background: #e8f3ff; }
 .post-prompt-cta .pc-links { margin-top: 16px; }
 @media (max-width: 620px) { .pc-box pre { max-height: 340px; font-size: 12px; padding: 16px; } }
+
+@media (max-width: 768px) {
+  .hero-portrait.hero-mascot img {
+    object-position: bottom center;
+    transform: scale(1.4);
+    transform-origin: bottom center;
+  }
+}
