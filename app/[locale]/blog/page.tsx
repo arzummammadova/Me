@@ -2,6 +2,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { PageShell } from "@/components/page-shell";
 import { Link } from "@/i18n/navigation";
 import { articleIds, mediumArticles } from "@/data/profile";
+import { promptPosts } from "@/data/prompts";
 import { ArrowUpRight } from "lucide-react";
 import Image from "next/image";
 
@@ -23,7 +24,9 @@ export default async function Blog({
   return (
     <PageShell section="blog">
       <div className="article-list">
-        {articleIds.map((id, i) => (
+        {articleIds.map((id, i) => {
+          const k = promptPosts[id]?.key ?? id;
+          return (
           <Link className={"article-card " + (id === "portfolio" ? "featured-article" : "")} href={"/blog/" + id} key={id}>
             <div className={"article-art art-" + (i - 1)} aria-hidden="true">
               {id === "portfolio" ? (
@@ -32,17 +35,18 @@ export default async function Blog({
             </div>
             <div className="article-card-copy">
               <p className="eyebrow">
-                {t(id + ".category")} · {t(id === "portfolio" ? "portfolio.readTime" : "readTime")}
+                {t(k + ".category")} · {t(id === "portfolio" ? "portfolio.readTime" : "readTime")}
               </p>
-              <h2>{t(id + ".title")}</h2>
-              <p>{t(id + ".excerpt")}</p>
+              <h2>{t(k + ".title")}</h2>
+              <p>{t(k + ".excerpt")}</p>
               <span className="text-link">
                 {t("read")}
                 <ArrowUpRight size={18} />
               </span>
             </div>
           </Link>
-        ))}
+          );
+        })}
         {mediumArticles.map((post) => (
           <a
             className="article-card"

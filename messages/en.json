@@ -19,7 +19,8 @@
     "closeMenu": "Close menu",
     "dock": "Quick navigation",
     "back": "Back",
-    "orderSite": "Order a website"
+    "orderSite": "Order a website",
+    "prompts": "Prompts"
   },
   "home": {
     "intro": "Meet Arzu",
@@ -227,7 +228,93 @@
       "takeawayTitle": "A useful prompt starts with a specific reference.",
       "takeawayText": "Be clear about what must stay unchanged, what moves and how the result should be checked. Reference images, scene timing and technical requirements establish the direction; responsiveness, accessibility and working navigation still need to be verified in the actual website."
     },
-    "medium": "Medium"
+    "medium": "Medium",
+    "promptCtaTitle": "Ready-made prompt",
+    "openPrompt": "Open the prompt",
+    "watchReel": "Watch the Reel",
+    "secondBrain": {
+      "category": "Productivity",
+      "title": "How to build a second brain with Obsidian and AI",
+      "excerpt": "Notes on your phone, ideas in your head, tasks everywhere? One prompt lets AI build a network of linked notes for you.",
+      "promptCta": "Comment BEYİN under the Reel, or copy the prompt straight from the Prompts page.",
+      "sections": [
+        {
+          "h": "What a second brain is",
+          "p": "A second brain is a note system where you keep ideas, projects and people in one place, linked together. Notes are not isolated files: they link to each other and form a network in graph view."
+        },
+        {
+          "h": "Step 1: Set up Obsidian",
+          "p": "Download Obsidian and open a new vault. A vault is just a folder on your computer; every note is stored there as a .md file. No account or subscription is needed."
+        },
+        {
+          "h": "Step 2: Pick an AI tool",
+          "p": "Grok, Claude (desktop) or Cursor all work. I used Grok. What matters is that the AI can write files into your vault folder. In Cursor you simply open the vault folder as a project."
+        },
+        {
+          "h": "Step 3: Paste the prompt",
+          "p": "The AI first asks 5 questions: what you do, which projects you work on, who you work with, what you expect from the brain. Then it creates this structure:",
+          "list": [
+            "Home.md: main dashboard",
+            "Projects/: a note per project",
+            "People/: key people",
+            "Ideas/Inbox.md: quick thoughts",
+            "Journal/: daily note",
+            "Templates/: ready templates"
+          ]
+        },
+        {
+          "h": "Step 4: Open the graph",
+          "p": "Open Graph view in Obsidian. Every [[note]] link becomes a line. When you give new information, the AI files it in the right folder and links it to related notes; you only write."
+        },
+        {
+          "h": "Tips",
+          "p": "Blur real names and personal data in any screenshots you share. Clean Inbox.md with AI every week. The prompt forbids deleting existing notes."
+        }
+      ]
+    },
+    "overleafCv": {
+      "category": "Career",
+      "title": "How to write a CV in Overleaf (ATS-friendly)",
+      "excerpt": "ATS often can't read Canva CVs. Here is how to build a clean, single-column CV with Overleaf and LaTeX, step by step.",
+      "promptCta": "Comment CV under the Reel, or copy the prompt straight from the Prompts page.",
+      "sections": [
+        {
+          "h": "Why an ATS-friendly CV",
+          "p": "At big companies your CV is read by an ATS (Applicant Tracking System) before a human. Multi-column designs, icons and text inside images are often misread, and the CV is rejected at the first stage."
+        },
+        {
+          "h": "Step 1: Create an Overleaf account",
+          "p": "Sign up free at overleaf.com, choose New Project, Blank Project. Keep the compiler as pdfLaTeX (the default)."
+        },
+        {
+          "h": "Step 2: Keep the structure simple",
+          "p": "One column, standard section names, no images:",
+          "list": [
+            "Summary: 2-3 sentences",
+            "Experience: company, title, dates, bullets",
+            "Projects: 2-4 real projects",
+            "Skills: technologies, comma separated",
+            "Education and Languages"
+          ]
+        },
+        {
+          "h": "Step 3: Let a prompt write the code",
+          "p": "Paste the CV prompt from the Prompts page into your AI. It asks for the job description and your experience, then returns a full .tex file. Paste it into main.tex and press Recompile."
+        },
+        {
+          "h": "Step 4: Write strong bullets",
+          "p": "Start each bullet with a verb and end with a number. Instead of 'built a website': 'Built a 3-page admin panel with React and a REST API, cutting load time by 40%.'"
+        },
+        {
+          "h": "Step 5: Check keywords",
+          "p": "Keywords from the job post (React, TypeScript, REST API) should appear naturally. Don't stuff; only list what you really know."
+        },
+        {
+          "h": "Step 6: Test the PDF",
+          "p": "Download the PDF, select all text and copy it: if it comes out in the right order, an ATS can read it too. Tailor the CV to each vacancy in 10 minutes."
+        }
+      ]
+    }
   },
   "notFound": {
     "title": "This page couldn't be found.",
@@ -470,6 +557,28 @@
       "design": "Hi Arzu! I'd like to order a design in Figma. A few words about the project: ",
       "video": "Hi Arzu! I'd like an AI-generated video. The idea in short: ",
       "seo": "Hi Arzu! I need help with my site's SEO. The site address: "
+    }
+  },
+  "promptsPage": {
+    "metaTitle": "Prompts",
+    "title": "Comment a keyword, get the prompt.",
+    "intro": "All the prompts I send to people who comment a keyword under my Reels. Copy one, paste it into your AI tool and use it.",
+    "comment": "Comment:",
+    "copy": "Copy",
+    "copied": "Copied",
+    "copyError": "Copy failed, please select the text manually.",
+    "reel": "Watch the Reel",
+    "post": "Read the blog post",
+    "note": "These prompts work in Grok, Claude, Cursor and other AI tools. Switch between EN and AZ versions if you like.",
+    "items": {
+      "beyin": {
+        "title": "Second brain: Obsidian + AI",
+        "description": "The AI asks you 5 questions, then builds a linked second brain for Obsidian by itself: projects, people, ideas and a daily journal."
+      },
+      "cv": {
+        "title": "ATS-friendly CV for Overleaf",
+        "description": "Turns your experience into a clean, single-column LaTeX CV that ATS software can read. Paste it into Overleaf and download the PDF."
+      }
     }
   }
 }

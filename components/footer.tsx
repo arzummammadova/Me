@@ -18,6 +18,7 @@ export function Footer() {
           ["/services", "services"],
           ["/why-me", "why"],
           ["/blog", "blog"],
+          ["/prompts", "prompts"],
           ["/contact", "contact"],
           ["/cv", "cv"],
         ].map(([href, label]) => (

@@ -47,6 +47,7 @@ const navLinks = [
   { href: "/projects", key: "projects" },
   { href: "/services", key: "services" },
   { href: "/blog", key: "blog" },
+  { href: "/prompts", key: "prompts" },
   { href: "/contact", key: "contact" },
   { href: "/cv", key: "cv" },
 ] as const;

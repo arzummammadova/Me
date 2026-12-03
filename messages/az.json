@@ -19,7 +19,8 @@
     "closeMenu": "Menyunu bağla",
     "dock": "Sürətli naviqasiya",
     "back": "Geri",
-    "orderSite": "Sayt sifariş et"
+    "orderSite": "Sayt sifariş et",
+    "prompts": "Promptlar"
   },
   "home": {
     "intro": "Arzu ilə tanış olun",
@@ -227,7 +228,93 @@
       "takeawayTitle": "Yaxşı prompt konkret referenslə başlayır.",
       "takeawayText": "Nəyin qorunmalı olduğunu, nəyin hərəkət etdiyini və nəticəni necə yoxlayacağınızı aydın yazın. Referens şəkilləri, səhnələrin vaxtı və texniki tələblər istiqaməti müəyyənləşdirir; real saytda isə responsivlik, əlçatanlıq və işlək naviqasiya ayrıca yoxlanmalıdır."
     },
-    "medium": "Medium"
+    "medium": "Medium",
+    "promptCtaTitle": "Hazır prompt",
+    "openPrompt": "Prompta bax",
+    "watchReel": "Reels-ə bax",
+    "secondBrain": {
+      "category": "Məhsuldarlıq",
+      "title": "Obsidian və AI ilə ikinci beyin necə qurulur",
+      "excerpt": "Qeydlər telefonda, fikirlər başda, tapşırıqlar hər yerdə? Bir prompt ilə AI sənin üçün bağlı qeydlər şəbəkəsi qurur.",
+      "promptCta": "Reels-in altına BEYİN yaz və ya promptu birbaşa Promptlar səhifəsindən kopyala.",
+      "sections": [
+        {
+          "h": "İkinci beyin nədir",
+          "p": "İkinci beyin fikirlərini, layihələrini və insanları bir yerdə, bir-birinə bağlı saxladığın qeyd sistemidir. Əsas fərq: qeydlər tək-tək fayl kimi qalmır, bir-birinə link verir və qraf görünüşündə bütöv şəbəkə yaranır."
+        },
+        {
+          "h": "Addım 1: Obsidian-ı qur",
+          "p": "Obsidian-ı yüklə və yeni vault aç. Vault sadəcə kompüterində bir qovluqdur, bütün qeydlər orada .md faylı kimi saxlanır. Heç bir hesab və abunə lazım deyil."
+        },
+        {
+          "h": "Addım 2: AI alətini seç",
+          "p": "Grok, Claude (desktop) və ya Cursor işləyir. Mən Grok-dan istifadə etdim. Vacib olan AI-ın vault qovluğuna fayl yaza bilməsidir. Cursor-da vault qovluğunu birbaşa layihə kimi açırsan."
+        },
+        {
+          "h": "Addım 3: Promptu yapışdır",
+          "p": "AI əvvəlcə 5 sual verir: nə işlə məşğulsan, hansı layihələr üzərindəsən, kimlərlə işləyirsən, beyindən nə gözləyirsən. Cavablara əsasən bu strukturu yaradır:",
+          "list": [
+            "Home.md: əsas panel",
+            "Projects/: hər layihə üçün qeyd",
+            "People/: vacib insanlar",
+            "Ideas/Inbox.md: sürətli fikirlər",
+            "Journal/: gündəlik qeyd",
+            "Templates/: hazır şablonlar"
+          ]
+        },
+        {
+          "h": "Addım 4: Qrafa bax",
+          "p": "Obsidian-da Graph view-u aç. Hər [[qeyd]] linki bir xəttə çevrilir. Yeni məlumat verəndə AI onu düzgün qovluğa qoyur və əlaqəli qeydlərə bağlayır, sən yalnız yazırsan."
+        },
+        {
+          "h": "Məsləhətlər",
+          "p": "Real adları və şəxsi məlumatı paylaşacağın ekran görüntülərində gizlət. Hər həftə Inbox.md-ni AI ilə təmizlə. Mövcud qeydləri silməsin deyə promptda qadağan olunub."
+        }
+      ]
+    },
+    "overleafCv": {
+      "category": "Karyera",
+      "title": "Overleaf-də CV necə yazılır (ATS-uyğun)",
+      "excerpt": "Canva CV-lərin çoxunu ATS düzgün oxumur. Overleaf və LaTeX ilə təmiz, tək sütunlu CV-ni addım-addım necə hazırlamaq olar.",
+      "promptCta": "Reels-in altına CV yaz və ya promptu birbaşa Promptlar səhifəsindən kopyala.",
+      "sections": [
+        {
+          "h": "Niyə ATS-uyğun CV",
+          "p": "Böyük şirkətlərdə CV-nə əvvəl insan yox, ATS (Applicant Tracking System) baxır. Çoxsütunlu dizayn, ikon və şəkil içindəki yazılar çox vaxt düzgün oxunmur, CV ilk mərhələdə kənarda qalır."
+        },
+        {
+          "h": "Addım 1: Overleaf-də hesab aç",
+          "p": "overleaf.com-da pulsuz hesab yarat, New Project, Blank Project seç. Kompilyator pdfLaTeX olsun (standart seçimdir)."
+        },
+        {
+          "h": "Addım 2: Sadə struktur",
+          "p": "Tək sütun, standart bölmə adları və heç bir şəkil:",
+          "list": [
+            "Summary: 2-3 cümləlik xülasə",
+            "Experience: şirkət, vəzifə, tarix, bəndlər",
+            "Projects: 2-4 real layihə",
+            "Skills: texnologiyalar vergüllə",
+            "Education və Languages"
+          ]
+        },
+        {
+          "h": "Addım 3: Promptla kodu yazdır",
+          "p": "Promptlar səhifəsindəki CV promptunu AI-a yapışdır. O səndən vakansiyanı və təcrübəni soruşur, sonra tam .tex faylı verir. Faylı main.tex-in içinə yapışdır və Recompile düyməsinə bas."
+        },
+        {
+          "h": "Addım 4: Bəndləri güclü yaz",
+          "p": "Hər bənd feillə başlasın və rəqəmlə bitsin. 'Sayt hazırladım' əvəzinə: 'React və REST API ilə 3 səhifəlik admin panel qurdum, yükləmə müddətini 40% azaltdım.'"
+        },
+        {
+          "h": "Addım 5: Açar sözləri yoxla",
+          "p": "Vakansiyadakı açar sözləri (React, TypeScript, REST API) CV-də təbii şəkildə olmalıdır. Şişirtmə, yalnız həqiqətən bildiyin şeyləri yaz."
+        },
+        {
+          "h": "Addım 6: PDF-i yoxla",
+          "p": "Download PDF et, sonra bütün mətni seçib kopyala: düzgün sıra ilə çıxırsa, ATS də oxuya bilər. Hər vakansiya üçün CV-ni 10 dəqiqəyə yenilə."
+        }
+      ]
+    }
   },
   "notFound": {
     "title": "Bu səhifə tapılmadı.",
@@ -470,6 +557,28 @@
       "design": "Salam, Arzu! Figma-da dizayn sifariş etmək istəyirəm. Layihə haqqında: ",
       "video": "Salam, Arzu! AI ilə video hazırlatmaq istəyirəm. İdeya: ",
       "seo": "Salam, Arzu! Saytımın SEO-su ilə bağlı köməyə ehtiyacım var. Saytın ünvanı: "
+    }
+  },
+  "promptsPage": {
+    "metaTitle": "Promptlar",
+    "title": "Şərhə yaz, prompt sənin olsun.",
+    "intro": "Reels-lərimin altına açar sözü yazanlara göndərdiyim promptlar bir yerdə. Kopyala, AI alətinə yapışdır və işlət.",
+    "comment": "Şərhə yaz:",
+    "copy": "Kopyala",
+    "copied": "Kopyalandı",
+    "copyError": "Kopyalamaq alınmadı, mətni əl ilə seç.",
+    "reel": "Reels-ə bax",
+    "post": "Bloq yazısını oxu",
+    "note": "Promptlar Grok, Claude, Cursor və digər AI alətlərində işləyir. İstəsən EN və AZ versiyaları arasında keç.",
+    "items": {
+      "beyin": {
+        "title": "İkinci beyin: Obsidian + AI",
+        "description": "AI sənə 5 sual verir, sonra Obsidian üçün bir-biri ilə bağlı qeydlərdən ibarət ikinci beyni (layihələr, insanlar, ideyalar, gündəlik) özü qurur."
+      },
+      "cv": {
+        "title": "Overleaf üçün ATS-uyğun CV",
+        "description": "Təcrübəni təmiz, tək sütunlu və ATS-in oxuya biləcəyi LaTeX CV-yə çevirir. Overleaf-də yapışdırıb PDF-i yükləyirsən."
+      }
     }
   }
 }

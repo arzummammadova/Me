@@ -55,7 +55,7 @@ export const skills = [
   "Git",
   "Figma",
 ];
-export const articleIds = ["portfolio"] as const;
+export const articleIds = ["portfolio", "ikinci-beyin", "overleaf-cv"] as const;
 // export const articleIds = ["portfolio", "interfaces", "motion", "localization"] as const;
 
 export const mediumArticles = [
