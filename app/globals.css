@@ -2753,7 +2753,7 @@ body:has(.content-page) {
 /* ===== BEGIN mascot-phrases ===== */
 .home-mascot {
   align-items: flex-end;
-  --mascot-w: 108px;
+  --mascot-w: 80px;
 }
 .mascot-figure {
   width: var(--mascot-w);
@@ -2792,12 +2792,12 @@ body:has(.content-page) {
 }
 @media (max-width: 1180px) {
   .home-mascot {
-    --mascot-w: 92px;
+    --mascot-w: 70px;
   }
 }
 @media (max-width: 768px) {
   .home-mascot {
-    --mascot-w: 66px;
+    --mascot-w: 52px;
   }
 }
 @media (prefers-reduced-motion: reduce) {
