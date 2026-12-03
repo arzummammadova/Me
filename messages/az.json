@@ -108,7 +108,7 @@
     "location": "Sumqayıt, Azərbaycan",
     "skills": "Texniki bacarıqlar",
     "languages": "Dillər",
-    "languageList": "Azərbaycan dili — ana dili; Rus dili — yaxşı; İngilis dili — orta səviyyə (Intermediate).",
+    "languageList": "Azərbaycan dili; Rus dili; İngilis dili.",
     "experience": "İş təcrübəsi",
     "clomniDate": "İyul 2026",
     "clomniName": "Clomni",
@@ -526,9 +526,9 @@
       "ai": "Süni intellekt alətləri"
     },
     "langs": {
-      "az": "Azərbaycan dili — ana dili",
-      "en": "İngilis dili — orta səviyyə (Intermediate)",
-      "ru": "Rus dili — yaxşı"
+      "az": "Azərbaycan dili",
+      "en": "İngilis dili",
+      "ru": "Rus dili"
     }
   },
   "needPicker": {

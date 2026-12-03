@@ -108,7 +108,7 @@
     "location": "Sumgait, Azerbaijan",
     "skills": "Technical skills",
     "languages": "Languages",
-    "languageList": "Azerbaijani — native; Russian — good; English — Intermediate.",
+    "languageList": "Azerbaijani; Russian; English.",
     "experience": "Experience",
     "clomniDate": "July 2026",
     "clomniName": "Clomni",
@@ -526,9 +526,9 @@
       "ai": "AI tools"
     },
     "langs": {
-      "az": "Azerbaijani — native",
-      "en": "English — Intermediate",
-      "ru": "Russian — good"
+      "az": "Azerbaijani",
+      "en": "English",
+      "ru": "Russian"
     }
   },
   "needPicker": {
