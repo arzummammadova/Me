@@ -34,16 +34,8 @@
     "outroDescription": "Mən Arzu, front-end developerəm. React və Next.js ilə aydın, responsiv və istifadəsi rahat interfeyslər hazırlayıram. Hər detalda həm dizaynı, həm də onun necə işlədiyini düşünürəm.",
     "more": "Məni tanı",
     "contact": "Birlikdə işləyək",
-    "mascot": "Sayt sifariş et",
-    "mascotPhrases": {
-      "website": "Sayt sifariş et",
-      "design": "Dizayn sifariş et",
-      "video": "Video sifariş et",
-      "english": "İngilis dili öyrən",
-      "store": "Mağazanı aç",
-      "lessons": "Dərslərə qoşul"
-    },
-    "mascotAriaSuffix": "əlaqə səhifəsinə keç"
+    "mascot": "İşlərimi gör",
+    "mascotAriaSuffix": "layihələr səhifəsinə keç"
   },
   "showcase": {
     "title": "Seçilmiş layihələr",

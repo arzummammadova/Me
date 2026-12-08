@@ -3,7 +3,6 @@ import { useEffect, useState } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import { Link, usePathname } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
-import { dockLinks } from "@/components/floating-dock";
 
 export function Flag({ locale }: { locale: string }) {
   if (locale === "az") {
@@ -43,10 +42,10 @@ export function Flag({ locale }: { locale: string }) {
 
 const navLinks = [
   { href: "/", key: "home" },
-  { href: "/about", key: "about" },
-  { href: "/projects", key: "projects" },
-  { href: "/services", key: "services" },
-  { href: "/blog", key: "blog" },
+  { href: "/about", key: "about", inDock: true },
+  { href: "/projects", key: "projects", hideDesktopOnHome: true },
+  { href: "/services", key: "services", inDock: true },
+  { href: "/blog", key: "blog", inDock: true },
   { href: "/prompts", key: "prompts" },
   { href: "/contact", key: "contact" },
   { href: "/cv", key: "cv" },
@@ -59,12 +58,24 @@ export function Header() {
   const home = pathname === "/";
   const [open, setOpen] = useState(false);
   useEffect(() => {
+    setOpen(false);
+  }, [pathname, locale]);
+  useEffect(() => {
     if (!open) return;
+    const root = document.documentElement;
+    const prevHtml = root.style.overflow;
+    const prevBody = document.body.style.overflow;
+    root.style.overflow = "hidden";
+    document.body.style.overflow = "hidden";
     const onKey = (e: KeyboardEvent) => {
       if (e.key === "Escape") setOpen(false);
     };
     window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
+    return () => {
+      window.removeEventListener("keydown", onKey);
+      root.style.overflow = prevHtml;
+      document.body.style.overflow = prevBody;
+    };
   }, [open]);
   return (
     <>
@@ -92,14 +103,14 @@ export function Header() {
           </Link>
         )}
         <nav aria-label={t("navigation")} className="header-nav" id="site-nav">
-          {navLinks
-            .filter((link) =>
-              home ? link.href !== "/projects" : !dockLinks.some((d) => d.href === link.href),
-            )
-            .map((link) => (
+          {navLinks.map((link) => (
             <Link
               key={link.href}
-              className="header-block"
+              className={
+                "header-block" +
+                ("hideDesktopOnHome" in link ? " nav-hide-home-desktop" : "") +
+                ("inDock" in link ? " nav-hide-sub-desktop" : "")
+              }
               href={link.href}
               onClick={() => setOpen(false)}
               aria-current={
@@ -122,6 +133,7 @@ export function Header() {
               hrefLang={l}
               aria-current={locale === l ? "true" : undefined}
               aria-label={t(l)}
+              onClick={() => setOpen(false)}
             >
               <Flag locale={l} />
             </Link>

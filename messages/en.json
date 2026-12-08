@@ -34,16 +34,8 @@
     "outroDescription": "I'm Arzu, a front-end developer. I build clear, responsive and approachable interfaces with React and Next.js. Every detail is a balance between how it looks and how it works.",
     "more": "Get to know me",
     "contact": "Let's work together",
-    "mascot": "Order a website",
-    "mascotPhrases": {
-      "website": "Order a website",
-      "design": "Order a design",
-      "video": "Order a video",
-      "english": "Learn English",
-      "store": "Open your store",
-      "lessons": "Join the lessons"
-    },
-    "mascotAriaSuffix": "go to the contact page"
+    "mascot": "See my work",
+    "mascotAriaSuffix": "go to the projects page"
   },
   "showcase": {
     "title": "Selected projects",
