@@ -6,7 +6,6 @@ export const mascotPhrases = [
   { key: "video", href: "/contact" },
   { key: "english", href: "/contact" },
   { key: "store", href: "/contact" },
-  { key: "lessons", href: "/contact" },
 ] as const;
 
 export const MASCOT_INTERVAL_MS = 2500;

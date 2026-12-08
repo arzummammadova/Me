@@ -32,12 +32,6 @@ export default async function Contact({
                 <span>{profile.phone}</span>
               </a>
             </li>
-            <li>
-              <span className="channel-static">
-                <span className="channel-icon"><ChannelIcon name="location" /></span>
-                <span>{t("location")}</span>
-              </span>
-            </li>
           </ul>
           <p className="socials-label">{t("socialsLabel")}</p>
           <ul className="contact-social-grid">

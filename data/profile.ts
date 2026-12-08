@@ -9,7 +9,7 @@ export const profile = {
 export const socials = [
   { id: "linkedin", label: "LinkedIn", handle: "Arzu Mammadova", url: "https://www.linkedin.com/in/arzu-mammadova-892b25269/" },
   { id: "github", label: "GitHub", handle: "@arzummammadova", url: "https://github.com/arzummammadova" },
-  { id: "instagram", label: "Instagram", handle: "@arzu.codes", url: "https://instagram.com/arzu.codes" },
+  { id: "instagram", label: "Instagram", handle: "@arzuuimammadova", url: "https://instagram.com/arzuuimammadova" },
   { id: "medium", label: "Medium", handle: "@arzuuimammadova", url: "https://medium.com/@arzuuimammadova" },
 ] as const;
 export const projects = [
