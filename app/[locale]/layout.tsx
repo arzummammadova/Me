@@ -38,6 +38,7 @@ export async function generateMetadata({
     publisher: "Arzu Məmmədova",
     robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 } },
     ...pageMetadata(l, ""),
+    verification: { google: "DNKvnyvOaRholLlrMHna2bkDMj91vFxTsh8zG1cp_t0" },
   };
 }
 export function generateStaticParams() {
