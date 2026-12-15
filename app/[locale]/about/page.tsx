@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { getTranslations, setRequestLocale } from "next-intl/server";
+import { pageMetadata, withName } from "@/lib/seo";
 import { PageShell } from "@/components/page-shell";
 import { ServiceIcon } from "@/components/service-icon";
 import { Link } from "@/i18n/navigation";
@@ -15,7 +16,7 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "about" });
-  return { title: t("metaTitle"), description: t("bio1") };
+  return pageMetadata(locale, "/about", { title: t("metaTitle"), description: withName(locale, t("bio1")) });
 }
 
 const experience = ["clomni", "bein", "alfin", "jobing"] as const;

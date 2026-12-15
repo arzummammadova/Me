@@ -1,10 +1,23 @@
 import { Suspense } from "react";
+import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
+import { pageMetadata, withName, pageDescriptions } from "@/lib/seo";
+
 import { PageShell } from "@/components/page-shell";
 import { ContactForm } from "@/components/contact-form";
 import { ContactFormWithTopic } from "@/components/contact-form-topic";
 import { ChannelIcon } from "@/components/brand-icons";
 import { profile, socials } from "@/data/profile";
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}): Promise<Metadata> {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "nav" });
+  return pageMetadata(locale, "/contact", { title: t("contact"), description: pageDescriptions(locale, "contact") });
+}
 
 export default async function Contact({
   params,

@@ -8,6 +8,8 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { HomeMascot } from "@/components/home-mascot";
 import { FloatingDock } from "@/components/floating-dock";
+import { JsonLd } from "@/components/json-ld";
+import { SITE_URL, siteCopy, pageMetadata, isLocale, type Locale } from "@/lib/seo";
 import "../globals.css";
 
 const inter = Inter({
@@ -17,14 +19,27 @@ const inter = Inter({
   display: "swap",
 });
 
-export const metadata: Metadata = {
-  title: {
-    default: "Arzu Mammadova — Front-End Developer",
-    template: "%s | Arzu Mammadova",
-  },
-  description:
-    "Arzu Mammadova — React, Next.js & creative frontend development. Selected work, experience and contact.",
-};
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}): Promise<Metadata> {
+  const { locale } = await params;
+  const l: Locale = isLocale(locale) ? locale : "az";
+  const copy = siteCopy[l];
+  return {
+    metadataBase: new URL(SITE_URL),
+    title: { default: copy.title, template: copy.template },
+    description: copy.description,
+    keywords: copy.keywords,
+    applicationName: "Arzu Məmmədova",
+    authors: [{ name: "Arzu Məmmədova", url: SITE_URL }],
+    creator: "Arzu Məmmədova",
+    publisher: "Arzu Məmmədova",
+    robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 } },
+    ...pageMetadata(l, ""),
+  };
+}
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
 }
@@ -42,6 +57,7 @@ export default async function LocaleLayout({
   return (
     <html lang={locale} className={inter.variable}>
       <body>
+        <JsonLd locale={isLocale(locale) ? locale : "az"} />
         <NextIntlClientProvider messages={messages}>
           <Header />
           {children}

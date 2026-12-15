@@ -1,8 +1,21 @@
+import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
+import { pageMetadata, withName, pageDescriptions } from "@/lib/seo";
+
 import { PageShell } from "@/components/page-shell";
 import { Asset } from "@/components/asset";
 import { skills } from "@/data/profile";
 import { Link } from "@/i18n/navigation";
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}): Promise<Metadata> {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "nav" });
+  return pageMetadata(locale, "/why-me", { title: t("why"), description: pageDescriptions(locale, "why") });
+}
+
 export default async function WhyMe({
   params,
 }: {

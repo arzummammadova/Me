@@ -1,4 +1,6 @@
+import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { pageMetadata, withName } from "@/lib/seo";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import { articleIds } from "@/data/profile";
@@ -6,6 +8,18 @@ import { promptPosts } from "@/data/prompts";
 import { ArrowUpRight } from "lucide-react";
 import { PortfolioStory } from "@/components/portfolio-story";
 import { SkyClouds } from "@/components/sky-clouds";
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string; slug: string }>;
+}): Promise<Metadata> {
+  const { locale, slug } = await params;
+  if (!articleIds.some((id) => id === slug)) return {};
+  const t = await getTranslations({ locale, namespace: "blog" });
+  const k = promptPosts[slug]?.key ?? slug;
+  return pageMetadata(locale, "/blog/" + slug, { title: t(k + ".title"), description: withName(locale, t(k + ".excerpt")) });
+}
+
 export default async function Article({
   params,
 }: {

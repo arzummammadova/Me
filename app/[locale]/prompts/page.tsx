@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
+import { pageMetadata, withName } from "@/lib/seo";
 import { PageShell } from "@/components/page-shell";
 import { PromptCard } from "@/components/prompt-card";
 import { promptItems, promptTexts } from "@/data/prompts";
@@ -11,7 +12,7 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "promptsPage" });
-  return { title: t("metaTitle"), description: t("intro") };
+  return pageMetadata(locale, "/prompts", { title: t("metaTitle"), description: withName(locale, t("intro")) });
 }
 
 export default async function Prompts({

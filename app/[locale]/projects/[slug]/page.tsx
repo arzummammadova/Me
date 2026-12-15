@@ -3,6 +3,7 @@ import Image from "next/image";
 import { LoadingImage } from "@/components/loading-image";
 import { notFound } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
+import { pageMetadata, withName } from "@/lib/seo";
 import { SkyClouds } from "@/components/sky-clouds";
 import { ServiceIcon } from "@/components/service-icon";
 import { Link } from "@/i18n/navigation";
@@ -37,7 +38,7 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
   const { locale, slug } = await params;
   const project = findProject(slug);
   if (!project) return {};
-  return { title: project.name, description: await describe(locale, project.id) };
+  return pageMetadata(locale, "/projects/" + slug, { title: project.name, description: withName(locale, await describe(locale, project.id)) });
 }
 
 const sizes: Record<ShowcaseBlock["layout"], string> = {

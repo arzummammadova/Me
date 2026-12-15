@@ -1,4 +1,7 @@
+import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
+import { pageMetadata, withName, pageDescriptions } from "@/lib/seo";
+
 import { PageShell } from "@/components/page-shell";
 import { Link } from "@/i18n/navigation";
 import { articleIds, mediumArticles } from "@/data/profile";
@@ -11,6 +14,16 @@ function formatPostDate(iso: string, locale: string) {
     locale === "az" ? "az-AZ" : locale,
     { day: "numeric", month: "short", year: "numeric" },
   ).format(new Date(iso + "T12:00:00"));
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}): Promise<Metadata> {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "nav" });
+  return pageMetadata(locale, "/blog", { title: t("blog"), description: pageDescriptions(locale, "blog") });
 }
 
 export default async function Blog({

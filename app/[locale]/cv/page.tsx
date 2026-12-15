@@ -1,7 +1,20 @@
+import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
+import { pageMetadata, withName, pageDescriptions } from "@/lib/seo";
+
 import { PageShell } from "@/components/page-shell";
 import { profile, skills, projects } from "@/data/profile";
 import { Download, ArrowUpRight } from "lucide-react";
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}): Promise<Metadata> {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "nav" });
+  return pageMetadata(locale, "/cv", { title: t("cv"), description: pageDescriptions(locale, "cv") });
+}
+
 export default async function CV({
   params,
 }: {
