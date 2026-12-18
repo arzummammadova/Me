@@ -1,7 +1,6 @@
 export const profile = {
   name: "Arzu Mammadova",
   email: "arzuuimammadova@gmail.com",
-  phone: "+994 55 514 01 99",
   linkedin: "https://www.linkedin.com/in/arzu-mammadova-892b25269/",
   github: "https://github.com/arzummammadova",
   cv: "/documents/Arzu-Mammadova-CV.pdf",

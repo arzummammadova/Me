@@ -39,12 +39,6 @@ export default async function Contact({
                 <span>{profile.email}</span>
               </a>
             </li>
-            <li>
-              <a href="tel:+994555140199">
-                <span className="channel-icon"><ChannelIcon name="phone" /></span>
-                <span>{profile.phone}</span>
-              </a>
-            </li>
           </ul>
           <p className="socials-label">{t("socialsLabel")}</p>
           <ul className="contact-social-grid">

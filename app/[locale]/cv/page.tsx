@@ -35,7 +35,6 @@ export default async function CV({
           <h2>{profile.name}</h2>
           <p>{t("role")}</p>
           <a href={`mailto:${profile.email}`}>{profile.email}</a>
-          <a href="tel:+994555140199">{profile.phone}</a>
           <p>{t("location")}</p>
           <h3>{t("skills")}</h3>
           <div className="skill-tags small">
