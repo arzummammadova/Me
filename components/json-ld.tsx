@@ -18,7 +18,7 @@ export function JsonLd({ locale }: { locale: Locale }) {
       "Арзу Мамедова",
     ],
     url: SITE_URL,
-    image: SITE_URL + "/assets/portrait.png",
+    image: SITE_URL + "/assets/avatar.png",
     jobTitle: "Front-End Developer",
     description: copy.description,
     email: "mailto:" + profile.email,

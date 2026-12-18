@@ -50,7 +50,7 @@ export function HomeExperience() {
           />
           <Link href="/why-me" className="card-link" aria-label={t("cardLink")}>
             <Asset
-              name="developer-card.svg"
+              name="developer-card-avatar.png"
               className="developer-card"
               alt={t("cardAlt")}
               priority
@@ -58,7 +58,7 @@ export function HomeExperience() {
             />
           </Link>
           <Asset
-            name="portrait.svg"
+            name="avatar.png"
             className="hero-portrait"
             alt={t("portraitAlt")}
             priority
