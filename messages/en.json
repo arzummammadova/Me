@@ -75,7 +75,7 @@
   "contact": {
     "title": "Let's talk.",
     "intro": "Have an idea, a project or an opportunity to collaborate? I'd love to hear about it.",
-    "aside": "Tell me a little about your project, its goals, the existing design and what you're looking for.",
+    "aside": "Tell me what you're interested in, the type of website if you're ordering one, and a phone number where I can reach you.",
     "location": "Sumgait, Azerbaijan",
     "name": "Your name",
     "email": "Email",
@@ -86,11 +86,35 @@
     "nameError": "Please enter a name with at least 2 characters.",
     "emailError": "Please enter a valid email address.",
     "messageError": "Your message needs at least 20 characters.",
-    "formNote": "This form opens a prepared message in your email app. You confirm sending there. If you haven't configured an email app, write directly to the address shown here.",
+    "formNote": "This form opens a prepared message in your email app. You confirm sending there.",
     "send": "Open in email",
     "subject": "Portfolio enquiry — {name}",
-    "ready": "Your message is prepared and passed to your email app. Please confirm sending there. If it didn't open, you can send your message directly to my email address.",
-    "socialsLabel": "Find me online"
+    "ready": "Your message is prepared and passed to your email app. Please confirm sending there.",
+    "socialsLabel": "Find me online",
+    "interest": "What are you interested in?",
+    "interestError": "Please choose what you're interested in.",
+    "interests": {
+      "website": "Website order",
+      "design": "Design",
+      "video": "Video",
+      "seo": "SEO",
+      "other": "Other"
+    },
+    "siteType": "What type of website?",
+    "siteTypeError": "Please choose the type of website.",
+    "siteTypes": {
+      "landing": "Landing page",
+      "corporate": "Corporate website",
+      "ecommerce": "Online store",
+      "webapp": "Web application",
+      "portfolio": "Portfolio",
+      "other": "Other"
+    },
+    "phone": "Your contact number",
+    "phonePlaceholder": "+994 __ ___ __ __",
+    "phoneError": "Please enter a valid contact number.",
+    "choose": "Choose",
+    "notProvided": "Not provided"
   },
   "cv": {
     "title": "Learning. Building. Growing.",

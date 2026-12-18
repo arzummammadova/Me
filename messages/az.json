@@ -75,7 +75,7 @@
   "contact": {
     "title": "Gəlin danışaq.",
     "intro": "Bir ideyanız, layihəniz və ya əməkdaşlıq təklifiniz var? Sizi dinləməyə hazıram.",
-    "aside": "Layihənin məqsədi, mövcud dizaynı və gözləntiləriniz haqqında qısa məlumat göndərə bilərsiniz.",
+    "aside": "Nə ilə maraqlandığınızı, sayt sifarişi olarsa onun tipini və sizinlə əlaqə saxlamaq üçün nömrənizi qeyd edin.",
     "location": "Sumqayıt, Azərbaycan",
     "name": "Adınız",
     "email": "E-poçt",
@@ -86,11 +86,35 @@
     "nameError": "Ən azı 2 simvoldan ibarət ad daxil edin.",
     "emailError": "Düzgün e-poçt ünvanı daxil edin.",
     "messageError": "Mesaj ən azı 20 simvoldan ibarət olmalıdır.",
-    "formNote": "Bu forma hazır məktubu e-poçt proqramınızda açır. Göndərişi orada təsdiqləyirsiniz. E-poçt proqramı qurulmayıbsa, yuxarıdakı ünvana birbaşa yazın.",
+    "formNote": "Bu forma hazır məktubu e-poçt proqramınızda açır. Göndərişi orada təsdiqləyirsiniz.",
     "send": "E-poçtda aç",
     "subject": "Portfolio vasitəsilə əlaqə — {name}",
-    "ready": "Məktub hazırlandı və e-poçt proqramınıza ötürüldü. Göndərmək üçün həmin proqramda təsdiqləyin. Açılmadısa, mesajı birbaşa e-poçt ünvanıma göndərə bilərsiniz.",
-    "socialsLabel": "Sosial şəbəkələr"
+    "ready": "Məktub hazırlandı və e-poçt proqramınıza ötürüldü. Göndərmək üçün həmin proqramda təsdiqləyin.",
+    "socialsLabel": "Sosial şəbəkələr",
+    "interest": "Nə ilə maraqlanırsınız?",
+    "interestError": "Nə ilə maraqlandığınızı seçin.",
+    "interests": {
+      "website": "Sayt sifarişi",
+      "design": "Dizayn",
+      "video": "Video",
+      "seo": "SEO",
+      "other": "Digər"
+    },
+    "siteType": "Sayt nə tipdə olsun?",
+    "siteTypeError": "Saytın tipini seçin.",
+    "siteTypes": {
+      "landing": "Landing səhifə",
+      "corporate": "Korporativ sayt",
+      "ecommerce": "Onlayn mağaza",
+      "webapp": "Veb tətbiq",
+      "portfolio": "Portfolio",
+      "other": "Digər"
+    },
+    "phone": "Əlaqə nömrəniz",
+    "phonePlaceholder": "+994 __ ___ __ __",
+    "phoneError": "Düzgün əlaqə nömrəsi daxil edin.",
+    "choose": "Seçin",
+    "notProvided": "Qeyd olunmayıb"
   },
   "cv": {
     "title": "Öyrənirəm. Qururam. İnkişaf edirəm.",

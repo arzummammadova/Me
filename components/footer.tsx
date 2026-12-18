@@ -27,14 +27,16 @@ export function Footer() {
           </Link>
         ))}
       </nav>
-      <div className="socials">
-        <a href={profile.github} target="_blank" rel="noreferrer">
-          GitHub ↗
-        </a>
-        <a href={profile.linkedin} target="_blank" rel="noreferrer">
-          LinkedIn ↗
-        </a>
-      </div>
+      {pathname !== "/contact" && (
+        <div className="socials">
+          <a href={profile.github} target="_blank" rel="noreferrer">
+            GitHub ↗
+          </a>
+          <a href={profile.linkedin} target="_blank" rel="noreferrer">
+            LinkedIn ↗
+          </a>
+        </div>
+      )}
     </footer>
   );
 }

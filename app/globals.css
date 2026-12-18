@@ -858,6 +858,7 @@ body:has(.content-page) {
   color: #7891a5;
 }
 .field input,
+.field select,
 .field textarea {
   width: 100%;
   border: 1px solid var(--line);
@@ -869,6 +870,7 @@ body:has(.content-page) {
   outline: none;
 }
 .field input:focus,
+.field select:focus,
 .field textarea:focus {
   border-color: #307caf;
   box-shadow: 0 0 0 2px #307caf18;

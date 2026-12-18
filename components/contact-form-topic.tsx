@@ -11,5 +11,5 @@ export function ContactFormWithTopic() {
   const topic = params.get("topic");
   const known = topics.find((x) => x === topic);
   const message = known ? t(`prefill.${known}`) : "";
-  return <ContactForm key={known ?? "none"} initialMessage={message} />;
+  return <ContactForm key={known ?? "none"} initialMessage={message} initialInterest={known ?? ""} />;
 }
