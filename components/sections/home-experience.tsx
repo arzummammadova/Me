@@ -58,7 +58,7 @@ export function HomeExperience() {
             />
           </Link>
           <Asset
-            name="avatar.png"
+            name="mascot.png"
             className="hero-portrait"
             alt={t("portraitAlt")}
             priority
